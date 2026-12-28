@@ -88,7 +88,7 @@ export default function Footer() {
           <p className="text-white/30 text-sm">
             &copy; 2026 La Healthy Mit. Todos los derechos reservados.
           </p>
-          <a href="https://cofoundy.com" target="_blank" rel="noopener noreferrer"
+          <a href="https://cofoundy.dev" target="_blank" rel="noopener noreferrer"
             className="text-white/20 hover:text-white/40 transition-colors text-xs">
             Hecho con amor por Cofoundy
           </a>
